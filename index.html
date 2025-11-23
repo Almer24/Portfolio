@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="style/style.css"/>
+  <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <title>My Personal Portfolio</title>
+</head>
+<body id="body">
+  <header class="headCont">
+    <h2>Welcome to my Portfolio</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#aboutMe">About Me</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact Me</a>
+      <button class="darkBtn" id="darkBtn">Dark Mode</button>
+    </nav>
+  </header>
+  
+  <main id="mainCont">
+    <section id="home">
+      <div class="desCon">
+        <h1 class="opening1">Hi! I Am</h1>
+        <h1 class="opening2">Lumabas, Elmer G.</h1>
+        <div class="des">
+            I am a computer science student from Diaz College. I am currently on my fourth year and taking the course CS114 (Web Programming). 
+            I aspire to be a competent programmer that have a wide range of expertise inculding web development.
+        </div>
+        <a href="#portfolio"><button class="mainBtn">Portfolio</button></a>
+        <div class="socialCont">
+          <p>Find me at:</p>
+          <div class="social">
+            <a href="https://www.facebook.com/elmer.lumabas24?mibextid=ZbWKwL"><img src="img/fb.png"></a>
+            <a href="https://www.youtube.com/@lumabaselmer7837"><img src="img/yt.png"></a>
+            <a href="https://www.facebook.com/elmer.lumabas24?mibextid=ZbWKwL"><img src="img/x.png"></a>
+          </div>
+        </div>
+      </div>
+      <div class="picCon">
+        <div class="picBg">
+          <img class="myPhoto "src="img/image.png">
+        </div>
+      </div>
+    </section>
+    
+    <!-- <section id="skills">
+      <h1 class="">Skills</h2>
+      <table border=1>
+        <tr>
+          <th>Technical Skills</th>
+          <th>Personal Skills</th>
+        </tr>
+        <tr>
+          <td rowspan=4>
+            <ul>
+              <li>Microsoft Office</li>
+              <li>Intermediate Java</li>
+              <li>HTML and CSS</li>
+              <li>Basic Javascript</li>
+            </ul>
+          </td>
+          
+          <td rowspan=4>
+            <ol>
+              <li>Problem Solving</li>
+              <li>Hardworking</li>
+              <li>Eager to Learn</li>
+              <li>Work-Oriented</li>
+            </ol>
+          </td>
+        </tr>
+      </table>
+    </section> -->
+    
+    <section id="aboutMe">
+      <h1 class="aboutTitle">About <span class="me">Me</span></h1>
+      <div class="line"></div>
+      <div class="aboutCont">
+        <div class="profile2">
+          <img class="myPhoto2" src="img/profile2.png">
+        </div>
+        <div class="aboutMeText">
+          <p>Hello! I’m a passionate and curious Computer Science student from Diaz College with a strong interest in web development, systems design, and emerging technologies like artificial intelligence. I enjoy solving real-world problems through code and continuously strive to learn new tools and techniques to improve my skills.</p>
+          <p>Whether it's building websites, managing databases, or working on group projects, I love collaborating and turning ideas into functional systems. My goal is to become a full-stack developer or software engineer, and eventually contribute to impactful tech solutions that make life easier — especially in education and community services.</p>
+          <p>If you are interested, you can view <a href="#portfolio"><span class="me">some of my work here</span></a></p>
+        </div>
+      </div>
+      <div class="skillsCont">
+        <div class="personal">
+          <h1>Personal Information</h1>
+          <table>
+            <tr>
+              <td>Age</td>
+              <td>22 Years Old</td>
+            </tr>
+            <tr>
+              <td>Gender</td>
+              <td>Male</td>
+            </tr>
+            <tr>
+              <td>Birthdate</td>
+              <td>July 28, 2003</td>
+            </tr>
+            <tr>
+              <td>Height</td>
+              <td>5'7</td>
+            </tr>
+            <tr>
+              <td>Weight</td>
+              <td>secret</td>
+            </tr>
+          </table>
+        </div>
+        <div class="skills">
+          <h1>What I Can Do</h1>
+          <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>Responsive Design</li>
+            <li>Front-End Frameworks</li>
+            <li>Basic Animation</li>
+            <li>Form Handling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section id="portfolio">
+      <h1>Portfolio</h1>
+      <table border=1>
+        <tr>
+          <th class="projNo">Project</th>
+          <th class="projDes">Description</th>
+          <th class="projLink">Link</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>A copy of the old youtube UI using only HTML and CSS</td>
+          <td><a href="https://htmlpreview.github.io/?https://github.com/Almer24/Practice-Website/blob/master/youtube.html" target="_blank">View Project</a></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>A simple counter with basic Javascript code</td>
+          <td><a href="https://htmlpreview.github.io/?https://github.com/Almer24/Practice-Javascript/blob/master/kdh.html" target="_blank">View Project</a></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>A tribute page for our national hero</td>
+          <td><a href="https://htmlpreview.github.io/?https://github.com/Almer24/Tribute/blob/master/TributePage.html" target="_blank">View Project</a></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>A Form registration using only CSS and HTML</td>
+          <td><a href="https://htmlpreview.github.io/?https://github.com/Almer24/Practice-Form/blob/master/SurveyForm.html" target="_blank">View Project</a></td>
+        </tr>
+      </table>
+    </section> -->
+    
+    <section id="portfolio">
+      <h1><span class="me">My</span> Portfolio</h1>
+      <p>Take a look at some of my project. Hover to see details. <span class="me">Click to view project.</span></p>
+      <div class="projGrid">
+        <a href="http://localhost/website/customer/product.php" target="_blank">
+          <div class="projCard">
+            <img src="img/project1.png">
+            <div class="projInfo">
+              <p>An online ordering and management system for a custom cake shop. Customers can browse cakes by category, place and customize orders, schedule pickups, and track order status. Includes admin tools for managing products, reservations, and sales data.</p>
+            </div>
+          </div>
+        </a>
+        <a href="https://htmlpreview.github.io/?https://github.com/Almer24/Food-Website/blob/master/index.html" target="_blank">
+          <div class="projCard">
+            <img src="img/project2.png">
+            <div class="projInfo">
+              <p>A web-based recipe collection focused on traditional Visayan dishes. Users can explore regional favorites, view step-by-step cooking instructions, and learn about the cultural roots of each recipe through a simple, responsive interface.</p>
+            </div>
+          </div>
+        </a>
+        <a href="https://htmlpreview.github.io/?https://github.com/Almer24/Practice-Website/blob/master/youtube.html" target="_blank">
+          <div class="projCard">
+            <img src="img/project3.png">
+            <div class="projInfo">
+              <p>A front-end recreation of YouTube’s classic interface. Designed to replicate the look and feel of the platform’s earlier version, this project showcases layout accuracy, responsive design, and retro-themed UI development.</p>
+            </div>
+          </div>
+        </a>
+        <a href="https://htmlpreview.github.io/?https://github.com/Almer24/Practice-Form-/blob/master/SurveyForm.html" target="_blank">
+          <div class="projCard">
+            <img src="img/project4.png">
+            <div class="projInfo">
+              <p>A responsive web form designed for collecting employee or customer feedback. Features structured question types, form validation, and a clean layout optimized for usability and data gathering.</p>
+            </div>
+          </div>
+        </a>
+        <a href="https://htmlpreview.github.io/?https://github.com/Almer24/Portfolio-/blob/master/index.html" target="_blank">
+          <div class="projCard">
+            <img src="img/project5.png">
+            <div class="projInfo">
+              <p>A personal portfolio website mockup showcasing project highlights, skills, and contact info. Built with a modern layout and styled components to demonstrate design sense and front-end development skills.</p>
+            </div>
+          </div>
+        </a>
+        <a href="https://htmlpreview.github.io/?https://github.com/Almer24/Tribute/blob/master/TributePage.html" target="_blank">
+          <div class="projCard">
+            <img src="img/project6.png">
+            <div class="projInfo">
+              <p>A single-page website honoring Dr. José Rizal. Includes a brief biography, major works, and contributions to Philippine history, styled with a historical aesthetic to reflect his legacy.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h1 class="contactTitle">Contact <span class="me">Me</span></h1>
+      <p>For inquiry, send me a message here: </p>
+      <div class="contactCont">
+        <form id="contact-form">
+          <label for="name">Name: </label>
+          <input type="text" name="name" id="name" placeholder="Input your name" required>
+          
+          <label for="email">Email: </label>
+          <input type="email" name="email" id="email" placeholder="example@gmail.com" required>
+          
+          <label for="phoneNum">Phone Number: </label>
+          <input type="text" name="phoneNum" id="phoneNum" placeholder="09XXXXXXXXX">
+          
+          <label for="message">Message:</label>
+          <textarea name="message" id="message" rows="5" cols="4" placeholder="Type your message here" required></textarea>
+          
+          <input type="submit" value="Send Message" id="submit">
+        </form>
+        <div class="contactSocials">
+          <h1>Get In Touch</h1>
+          <h2>I'd like to hear from you!</h2>
+          <p>If you have any inquiries or just want to say hi, please use the contact form! You can also directly message me on my socials.</p>
+          <div class="CSC">
+            <a href="https://www.facebook.com/elmer.lumabas24?mibextid=ZbWKwL"><img src="img/facebook2.png"></a>
+            <a href="https://www.youtube.com/@lumabaselmer7837"><img src="img/youtube2.png"></a>
+            <a href="https://www.facebook.com/elmer.lumabas24?mibextid=ZbWKwL"><img src="img/x2.png"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <iframe width="100%" height="166" scrolling="no" frameborder="no" 
+  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/fueled_by_ramen/the-only-exception&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true">
+</iframe> -->
+
+  </main>
+<!-- //service_3ymw21m
+ A7AjDUlT5X4thIoHE
+ template_jdl7ceg -->
+  <footer>
+    <p> &copy;2025. All rights reseved.</p>
+  </footer>
+
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+  window.onload = () => {
+    window.scrollTo(0, 0);
+  };
+
+  (function(){
+    emailjs.init("A7AjDUlT5X4thIoHE"); // Replace with your actual EmailJS public key
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.sendForm("service_3ymw21m", "template_jdl7ceg", this)
+      .then(function() {
+        alert("Message sent successfully!");
+        document.getElementById("contact-form").reset();
+      }, function(error) {
+        alert("Failed to send message. Please try again.");
+        console.error("EmailJS error:", error);
+      });
+  });
+
+
+  const body = document.getElementById("body");
+  let isOn = false;
+  const darkBtn = document.getElementById("darkBtn");
+  const headCont = document.querySelector(".headCont");
+  const nav = document.querySelectorAll('a');
+  const span = document.querySelectorAll('span');
+  const aboutTitle = document.querySelector(".aboutTitle");
+  const form = document.querySelector("form");
+  const textArea = document.querySelector("textarea");
+  const focusedInput = document.querySelectorAll('input:not([type="submit"])');
+  const line = document.querySelector(".line");
+
+  darkBtn.addEventListener("click", changeMode);
+
+  function changeMode(){
+    if(isOn){
+      lightMode();
+    } else {
+      darkMode();
+    }
+  }
+
+  function darkMode(){
+    body.style.backgroundColor = "#001C29";
+    body.style.color = "white";
+    headCont.style.backgroundColor = "#001C29";
+    aboutTitle.style.backgroundColor = "#001C29";
+    line.style.backgroundColor = "white";
+    form.style.backgroundColor = "#001C29";
+    darkBtn.innerText = "Light Mode";
+    nav.forEach(link => {
+      link.style.color = "white";
+    });
+    span.forEach(link => {
+      link.style.color = "#2a35d8";
+    });
+    focusedInput.forEach(link => {
+      link.style.color = "white";
+    });
+    textArea.style.color = "white";
+    isOn = true;
+  }
+
+  function lightMode(){
+    isOn = false;
+    body.style.backgroundColor = "#F8f3ea";
+    body.style.color = "black";
+    headCont.style.backgroundColor = "#F8f3ea";
+    aboutTitle.style.backgroundColor = "#F8f3ea";
+    line.style.backgroundColor = "black";
+    form.style.backgroundColor = "#F8f3ea";
+    darkBtn.innerText = "Dark Mode";
+    nav.forEach(link => {
+      link.style.color = "black";
+    });
+    span.forEach(link => {
+      link.style.color = "#0B1597";
+    });
+    focusedInput.forEach(link => {
+      link.style.color = "black";
+    });
+    link.style.color = "black";
+  }
+  
+</script>
+</body>
+</html>
